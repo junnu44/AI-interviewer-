@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>AI Interview - Start</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container py-5">
+  <div class="card mx-auto" style="max-width:720px;">
+    <div class="card-body">
+      <h3 class="card-title">Start Interview</h3>
+      <form id="startForm" method="post" enctype="multipart/form-data" action="/start">
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input name="name" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input name="email" type="email" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Role Applied For</label>
+          <input name="role" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Years of Experience</label>
+          <input name="experience" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Hobbies</label>
+          <input name="hobbies" class="form-control">
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Upload Resume (PDF)</label>
+          <input name="resume" type="file" accept=".pdf" class="form-control">
+        </div>
+        <button class="btn btn-primary">Start Interview</button>
+      </form>
+    </div>
+  </div>
+</div>
+</body>
+</html>

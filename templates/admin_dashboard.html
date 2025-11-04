@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8"><title>Admin Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head><body class="bg-light">
+<div class="container py-4">
+  <h3>Candidates</h3>
+  <table class="table table-striped">
+    <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Interview</th><th>Action</th></tr></thead>
+    <tbody>
+    {% for r in candidates %}
+      <tr>
+        <td>{{ r[0] }}</td>
+        <td>{{ r[1] }}</td>
+        <td>{{ r[2] }}</td>
+        <td>{{ r[4] }}</td>
+        <td><a class="btn btn-sm btn-primary" href="/admin/candidate/{{ r[0] }}">View</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+</body></html>
